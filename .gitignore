@@ -1,0 +1,16 @@
+# 编译产物
+*.exe
+*.pdb
+*.obj
+
+# 第三方驱动 / 传感器库（二进制，不入仓库）
+lhm/
+TempGuard/
+payload.zip
+
+# 生成的图标（由 src/make_installer_icon.ps1 重新生成）
+src/installer.ico
+
+# 调试截图
+preview_*.png
+shot_*.png
